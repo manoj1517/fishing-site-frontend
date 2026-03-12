@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fishing-site-frontend/static/css/main.7f3a17c2.css",
+    "main.js": "/fishing-site-frontend/static/js/main.8167f77f.js",
+    "static/js/453.825386d9.chunk.js": "/fishing-site-frontend/static/js/453.825386d9.chunk.js",
+    "index.html": "/fishing-site-frontend/index.html",
+    "main.7f3a17c2.css.map": "/fishing-site-frontend/static/css/main.7f3a17c2.css.map",
+    "main.8167f77f.js.map": "/fishing-site-frontend/static/js/main.8167f77f.js.map",
+    "453.825386d9.chunk.js.map": "/fishing-site-frontend/static/js/453.825386d9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f3a17c2.css",
+    "static/js/main.8167f77f.js"
+  ]
+}
